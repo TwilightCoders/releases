@@ -6,6 +6,19 @@
         <description>Loma update feed</description>
         <language>en</language>
             <item>
+                <title>Version 0.6.4</title>
+                <pubDate>Tue, 27 Oct 2026 23:43:06 +0000</pubDate>
+                <sparkle:version>251</sparkle:version>
+                <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
+                <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+                <enclosure
+                    url="https://github.com/TwilightCoders/releases/releases/download/loma-v0.6.4-251/Loma-0.6.4-251.zip"
+                    sparkle:edSignature="gpvODf0TyIVHpmRXi4Mz6MjVg/CNGNQj66+4D2LGLujwMyiJD3l01T1uQ9K5avDyySU4MCfevM6KbJbSIurPDw=="
+                    length="17946741"
+                    type="application/octet-stream"
+                />
+            </item>
+            <item>
                 <title>Version 0.6.3</title>
                 <pubDate>Fri, 23 Oct 2026 17:49:54 +0000</pubDate>
                 <sparkle:version>249</sparkle:version>
