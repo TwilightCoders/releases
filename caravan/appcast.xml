@@ -3,6 +3,44 @@
     <channel>
         <title>Caravan</title>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Wed, 09 Dec 2026 10:07:20 -0700</pubDate>
+            <sparkle:version>20261209100543</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Added
+- Webapps: **Settings → Privacy → Manage Website Data…** lists every site that stored data in the app, what kind, and its cookies (name, domain, lifetime), with search. Remove one cookie without signing out of the whole site, one site, or everything.
+- Webapps: a page that cannot load shows Safari's error page instead of an empty window: "This Connection Is Not Private" for an untrusted certificate, "Can't Open This Page" otherwise. A self-signed certificate (a router, a NAS, a management board) can be trusted for that one site after a warning; a different certificate on the same site warns again, and Clear Website Data forgets the choice.
+- Webapps: a site that asks for an HTTP login (Basic or Digest) gets a sign-in sheet.
+- Webapps: a link's right-click menu offers **Open Link in New Tab** beside **Open Link in New Window**. Either keeps the link in the app, whatever site it is on; an ordinary click on another site's link still opens your default browser.
+- Webapps: **Download Image** and **Download Linked File** from the right-click menu save into Downloads.
+- Webapps: printing offers paper size, orientation and scale, as Safari does, so a label printer's roll size can be chosen.
+- Webapps: 1Blocker's **Scripts** run in Caravan apps (YouTube ad handling among them).
+- Drop an image dragged out of Safari, Chrome or Photos onto an app's icon, not only a file from Finder.
+
+### Changed
+- Webapp **Settings** are laid out like System Settings: titled groups of rows, one width for every pane, and the window changes only in height. **General** holds the name, icon, home page (**Use Current Page**), appearance and startup; **Notifications** lists the sites you allowed or denied.
+- Webapps: restored tabs appear together, once the session is back, instead of one by one over a blank tab.
+- Webapps: media with sound waits for a click (Safari's default, "Stop Media with Sound"), so a restored YouTube tab no longer starts playing at launch.
+- Webapps: **Show navigation controls** and **Home Page** apply to open windows at once.
+- Webapps: the Downloads popover's progress follows the download as it happens.
+- Icons: a full-bleed square icon with a thin see-through edge fills the icon edge to edge; the popup's preview and the built icon use the same theme colour.
+- Links stay in the app or go to the browser by the full Public Suffix List, so sites on shared hosts are told apart correctly.
+- The Safari extension says so when Caravan refuses a create, instead of staying on "Opening in Caravan…".
+- Logs keep a page's scheme, host and path only, never its query string.
+
+### Fixed
+- Webapps: **⌘T** opens the new tab in the window you are in. With the window the app opened at launch closed, it brought that window back with the new tab in it.
+- Webapps: **Edit Address** shows the page's own address when the page is on another site, instead of the app's home address.
+- The creation form's fields follow Light Mode.
+- The Advanced tab's actions run off the main thread with sheets, so the window no longer stalls while they work.
+- Updating Caravan or an app replaces the bundle in one staged step; a failure leaves the old one intact.
+
+]]></description>
+            <enclosure url="https://github.com/TwilightCoders/releases/releases/download/caravan-v0.4.0/Caravan-0.4.0.zip" length="11448347" type="application/octet-stream" sparkle:edSignature="q9eKP4uIF2cABR3pP/syC1yHfpEzrWzD6LYv621fyYzyYgPJgNVgA0mcpV7U82hdVbmKu44na5m34r5bdDxNBg=="/>
+        </item>
+        <item>
             <title>0.3.12</title>
             <pubDate>Thu, 22 Oct 2026 18:37:31 -0600</pubDate>
             <sparkle:version>20261022183528</sparkle:version>
